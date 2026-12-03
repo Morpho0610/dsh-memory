@@ -1,0 +1,15 @@
+{
+  "name": "@local/dsh-memory",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "description": "跨会话持久记忆：SQLite + FTS5 + sqlite-vec 混合召回，偏好变更自动失效",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "README.md"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}

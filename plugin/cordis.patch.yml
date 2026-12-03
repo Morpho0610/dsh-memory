@@ -1,0 +1,15 @@
+- id: mcp-manager
+  name: '@deepseek-ai/dsh-mcp-manager'
+  config:
+    servers:
+      memory:
+        transport: stdio
+        command: '/opt/dsh-memory/.venv/bin/python'
+        args:
+          - '/opt/dsh-memory/mcp_server.py'
+        cwd: '/opt/dsh-memory'
+        env:
+          MEMORY_DB_PATH: '/opt/dsh-memory/data/memory.db'
+          HF_ENDPOINT: 'https://hf-mirror.com'
+        startupTimeoutMs: 60000
+        enabled: true

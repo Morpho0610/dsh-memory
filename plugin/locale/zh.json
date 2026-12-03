@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "记忆层",
+    "description": "跨会话持久记忆：关键词 + 语义混合召回，偏好变更自动失效，全部本地 SQLite 存储。",
+    "detail": "docs/DETAIL.md"
+  }
+}

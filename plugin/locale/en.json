@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Memory layer",
+    "description": "Cross-session memory with hybrid keyword + semantic recall and automatic invalidation of superseded preferences, stored in a local SQLite file.",
+    "detail": "docs/DETAIL.md"
+  }
+}
